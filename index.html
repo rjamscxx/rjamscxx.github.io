@@ -206,6 +206,36 @@ footer a:hover{color:var(--ink)}
 .row .kind{font-size:13.5px;color:var(--muted);margin:6px 0}.row .card-foot{margin-top:10px}
 @media(max-width:420px){.nav{gap:10px;font-size:13px}.nav .btn{padding:8px 10px;font-size:13px}.brand{font-size:14px}.flow ol{grid-template-columns:1fr}}
 @media(max-width:350px){.top .wrap{flex-wrap:wrap;padding:10px 0;gap:6px;height:auto}.nav{width:100%;justify-content:space-between}}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #367662;outline-offset:4px}
+.top{background:rgba(251,252,250,.97);border-color:#dfe5df}
+.top .brand{letter-spacing:-.025em;color:#142f28}
+.top .nav .btn-dark,.btn-dark,.filters button[aria-pressed=true]{background:#173e35;border-color:#173e35;color:white}
+.btn,.filters button{border-radius:8px;min-height:42px}
+.btn:hover,.filters button:hover{border-color:#285745}
+.btn-dark:hover,.top .nav .btn-dark:hover{background:#0c2c24;color:white}
+.eyebrow,.project .status{font:500 12px/1.55 "Geist Mono",monospace;letter-spacing:.035em;text-transform:none;color:#356554}
+.card,.project,.gallery figure,.cs-card{border-radius:16px;border:1px solid #dfe5df;box-shadow:0 4px 16px #173e3505}
+.card:hover,.project:hover,.gallery figure:hover{border-color:#9cb3a9}
+img{max-width:100%}
+@media(max-width:720px){.nav .hide-sm{display:none}.nav{gap:12px}.nav .btn{padding:8px 12px}.top .wrap{min-height:64px}}
+@media(max-width:400px){.top .nav{gap:9px}.top .nav .btn{padding:8px 9px}}
+
+:root{--bg:#fbfcfa;--ink:#14231e;--body:#32423b;--line:#dfe5df;--muted:#56645e}
+.hero h1{letter-spacing:-.035em;line-height:1.07;text-wrap:balance}
+.hero .links,.project-actions{display:flex;flex-wrap:wrap;gap:12px 18px}
+.project-actions{margin:18px 0 0;gap:10px}
+.more-link{color:#225846;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b0c9bd;white-space:normal;line-height:1.6}
+.more-link:hover{text-decoration-color:currentColor}
+.card-body h3{margin-bottom:6px}.card-body .kind{margin-top:12px}.row{padding:24px 0}.row h3{line-height:1.45}
+.shot,.cs-stage{background:#f1f4f0}.shot img,.cover{object-fit:contain;object-position:center}
+#project-archive h2{font:500 34px/1.1 var(--serif);letter-spacing:-.025em}
+#project-archive p{max-width:620px;margin:12px 0 20px}
+@media(max-width:620px){.row{grid-template-columns:minmax(0,1fr);gap:12px}.row>div:nth-child(2){grid-row:auto}.hero .links{gap:10px 16px}.project-actions .btn{flex:1 1 auto}.card-body{padding:20px}.tag{white-space:normal}.hero .lede{font-size:16px}}
+.feature-shot img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin-bottom:16px}
+.flow ol{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li{font-size:13px;line-height:1.35;padding:9px;overflow-wrap:anywhere}
+@media(min-width:861px){.feature{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.flow ol{grid-template-columns:1fr}}
+.cs-card img{display:block}
 </style>
 </head>
 <body>
@@ -230,11 +260,11 @@ footer a:hover{color:var(--ink)}
     <div class="hero-grid">
       <div>
         <span class="status"><i></i>Open to full-time, contract and freelance work</span>
-        <h1 data-split>Full-Stack Developer Who Builds Business Systems.</h1>
+        <h1 data-split>Software for everyday business operations.</h1>
         <p class="lede">I’m Robert James Cabansay, a full-stack developer in San Pedro, Laguna. I lead development of Singel IPMS, which tracks project materials from purchase request to delivery. I also built Tenda Pro for cafés and restaurants.</p>
         <div class="actions">
-          <a class="btn btn-dark" href="mailto:rjamscxx@gmail.com">Email Me</a>
-          <a class="btn" href="assets/Robert-James-Cabansay-Resume.pdf" download>Download Resume (PDF)</a>
+          <a class="btn btn-dark" href="mailto:rjamscxx@gmail.com">Email me</a>
+          <a class="btn" href="assets/Robert-James-Cabansay-Resume.pdf" download>Download résumé</a>
         </div>
         <div class="links">
           <a href="https://github.com/rjamscxx" target="_blank" rel="noopener">GitHub</a>
@@ -267,7 +297,7 @@ footer a:hover{color:var(--ink)}
     <article class="card feature">
       <div class="card-body">
         <div class="eyebrow">Project Supply Chain Management</div>
-        <h3>Singel IPMS</h3><p><a class="more-link" href="projects/singel-ipms.html">Screenshots &amp; Case Study →</a></p>
+        <h3>Singel IPMS</h3><p><a class="more-link" href="projects/singel-ipms.html">View case study</a></p>
         <p class="kind">Integrated Project Management System · Singel Group of Companies</p>
         <p class="desc">If a project requests 100 units and only 60 arrive, the team needs to know what is still due and where those 60 went. I built Singel IPMS to connect requests, purchase orders, warehouse receipts and deliveries to the same project.</p>
         <ul>
@@ -280,7 +310,7 @@ footer a:hover{color:var(--ink)}
         </div>
         <p class="private" style="margin-top:12px">Private client system in development. Walkthrough available on request.</p>
       </div>
-      <div class="flow" aria-label="How a purchase moves through IPMS">
+      <div class="flow" aria-label="How a purchase moves through IPMS"><a class="feature-shot" href="projects/singel-ipms.html"><img src="assets/gallery/ipms-dashboard.jpg" alt="Singel IPMS dashboard, sample project records" loading="lazy"></a>
         <div class="eyebrow">From Request to Billing</div>
         <ol>
           <li>Project needs</li>
@@ -295,14 +325,14 @@ footer a:hover{color:var(--ink)}
       </div>
     </article>
 <article class="card corporate">
-        <div class="shot"><img src="assets/covers/singel-website.webp" alt="Singel Group homepage" loading="lazy" /></div>
+        <div class="shot"><img src="assets/gallery/singel-top.jpg" alt="Singel Group homepage" loading="lazy" /></div>
         <div class="card-body">
-          <div class="eyebrow">Corporate Web Development</div><h3>Singel Group Website</h3><p><a class="more-link" href="projects/singel-website.html">Screenshots &amp; Case Study →</a></p>
+          <div class="eyebrow">Corporate Web Development</div><h3>Singel Group Website</h3><p><a class="more-link" href="projects/singel-website.html">View case study</a></p>
           <p class="kind">Corporate Site for Five Operating Companies</p>
           <p class="desc">The site has one page per division, a WebGL hero and scroll-driven motion that turns off for reduced-motion users. Seven browser checks measure motion, contrast, performance and layout overlap at six screen widths.</p>
           <div class="card-foot">
             <div class="tags"><span class="tag">Next.js</span><span class="tag">React Three Fiber</span><span class="tag">GSAP</span></div>
-            <a class="more-link" href="https://singelgroup.vercel.app/" target="_blank" rel="noopener">Visit Site ↗</a>
+            <a class="more-link" href="https://singelgroup.vercel.app/" target="_blank" rel="noopener">Visit Site</a>
           </div>
         </div>
       </article>
@@ -310,18 +340,18 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
-<section class="showcase" aria-label="Tenda Pro dashboard">
+<section class="showcase" aria-label="Tenda Pro register">
   <div class="wrap">
     <div class="showcase-head" data-cs-head>
       <div class="eyebrow">Restaurant Operations · SaaS</div>
       <h2>Tenda Pro</h2>
       <p style="margin:16px 0">Café staff take an order at the counter and send it straight to the kitchen. Each sale deducts the ingredients in the recipe, so owners can check stock and food costs alongside sales.</p>
-      <p><a class="more-link" href="https://tendapro.app/" target="_blank" rel="noopener">Visit Tenda Pro ↗</a> &nbsp; <a class="more-link" href="projects/tenda-pro.html">Tenda Pro Screenshots &amp; Case Study →</a></p>
+      <div class="project-actions"><a class="btn btn-dark" href="https://tendapro.app/" target="_blank" rel="noopener">Visit Tenda Pro</a><a class="btn" href="projects/tenda-pro.html">View case study</a></div>
     </div>
     <div class="cs-stage" data-cs>
       <div class="cs-card" data-cs-card>
         <div class="cs-bar" aria-hidden="true"><i></i><i></i><i></i><span>tendapro.app</span></div>
-        <img src="assets/covers/tenda.webp" alt="Tenda Pro dashboard showing revenue, food cost percentage, gross margin and stock alerts" loading="lazy" width="1200" height="750" />
+        <img src="assets/gallery/tenda-pos.webp" alt="Tenda Pro register with a sample café order" loading="lazy" width="1200" height="750" />
       </div>
     </div>
   </div>
@@ -331,21 +361,21 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <div class="grid2">
       <article class="card">
-        <div class="shot"><img src="assets/covers/gold-palace.webp" alt="Gold Palace Streetwear storefront" loading="lazy" /></div>
+        <div class="shot"><img src="assets/gallery/gold-demo-dashboard.jpg" alt="Gold Palace Streetwear demo dashboard" loading="lazy" /></div>
         <div class="card-body">
-          <h3>Gold Palace Streetwear</h3><p><a class="more-link" href="projects/gold-palace-streetwear.html">Screenshots &amp; Case Study →</a></p>
+          <h3>Gold Palace Streetwear</h3><p><a class="more-link" href="projects/gold-palace-streetwear.html">View case study</a></p>
           <p class="kind">Streetwear storefront and retail operations</p>
           <p class="desc">Customers browse streetwear drops and place orders. The owner can review sales, manage stock and process in-store purchases.</p>
           <div class="card-foot">
             <div class="tags"><span class="tag">JavaScript</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
-            <a class="more-link" href="https://gold-palace-streetwear.vercel.app/" target="_blank" rel="noopener">Visit Store ↗</a>
+            <a class="more-link" href="https://gold-palace-streetwear.vercel.app/" target="_blank" rel="noopener">Visit Store</a>
           </div>
         </div>
       </article>
 <article class="card">
         <div class="shot"><img src="assets/gallery/grimez-demo-dashboard.jpg" alt="Grimez Collection PH dashboard" loading="lazy" /></div>
         <div class="card-body">
-          <h3>Grimez Collection PH</h3><p><a class="more-link" href="projects/grimez.html">Screenshots &amp; Case Study →</a></p>
+          <h3>Grimez Collection PH</h3><p><a class="more-link" href="projects/grimez.html">View case study</a></p>
           <p class="kind">Streetwear storefront and retail operations</p>
           <p class="desc">I built an independent storefront and dashboard for Grimez. The team tracks orders, inventory and sales in a separate database.</p>
           <div class="card-foot">
@@ -365,91 +395,91 @@ footer a:hover{color:var(--ink)}
     </div>
     <div class="list">
       <div class="row">
-        <h3>The Drop <small>Retail Business Suite</small><span class="row-links"><a class="more-link" href="projects/the-drop.html">Screenshots →</a></span></h3>
+        <h3>The Drop <small>Retail Business Suite</small><span class="row-links"><a class="more-link" href="projects/the-drop.html">View case study</a></span></h3>
         <div><p>Offline-first back office for a streetwear retailer: POS, inventory, delivery, payroll, P&amp;L and receipt printing. The app saves sales on the device first and syncs them through an outbox, and the server checks staff PINs.</p><div class="tags"><span class="tag">PWA</span><span class="tag">Supabase Edge Functions</span></div></div>
         <span class="private">Private</span>
       </div>
 
       <div class="row">
-        <h3>Leisure Travel and Tours <small>Bookings and Admin</small><span class="row-links"><a class="more-link" href="projects/leisure.html">Screenshots →</a></span></h3>
+        <h3>Leisure Travel and Tours <small>Bookings and Admin</small><span class="row-links"><a class="more-link" href="projects/leisure.html">View case study</a></span></h3>
         <div><p>A Baguio staycation and tours site with an admin CMS and two-way calendar (iCal) sync to prevent double bookings.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Supabase</span></div></div>
-        <a class="more-link" href="https://leisure-travel-tours.vercel.app/" target="_blank" rel="noopener">Visit ↗</a>
+        <a class="more-link" href="https://leisure-travel-tours.vercel.app/" target="_blank" rel="noopener">Visit</a>
       </div>
 
       <div class="row">
-        <h3>Strukkd Labs OS <small>Studio Operations</small><span class="row-links"><a class="more-link" href="projects/strukkd-os.html">Screenshots →</a></span></h3>
+        <h3>Strukkd Labs OS <small>Studio Operations</small><span class="row-links"><a class="more-link" href="projects/strukkd-os.html">View case study</a></span></h3>
         <div><p>The system I run my studio on: client intake, sales pipeline, quotes, contracts, invoices, release tracking and a prospect list for Manila, Cebu and Davao.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span></div></div>
         <span class="private">Private</span>
       </div>
 
 <div class="row">
-          <h3>Courtside PH</h3><div><p><a class="more-link" href="projects/courtside.html">Screenshots &amp; Case Study →</a></p>
+          <h3>Courtside PH</h3><div><p><a class="more-link" href="projects/courtside.html">View case study</a></p>
           <p class="kind">Court Reservations for Sports Venues</p>
           <p class="desc">Venues take bookings for six sports, with QR check-in, double-booking protection, offline support and an owner earnings view. Row-level security and edge functions control who can read and change data.</p>
           <div class="card-foot">
             <div class="tags"><span class="tag">PWA</span><span class="tag">Supabase</span><span class="tag">Edge Functions</span></div>
-            <a class="more-link" href="https://courtside-ph.vercel.app/" target="_blank" rel="noopener">Visit App ↗</a>
+            <a class="more-link" href="https://courtside-ph.vercel.app/" target="_blank" rel="noopener">Visit App</a>
           </div>
         </div></div>
-      <div class="row"><h3>Alta Pinos<small>Residence website and owner tools</small><span class="row-links"><a class="more-link" href="projects/alta-pinos.html">Screenshots →</a></span></h3><div><p>Visitors can explore residence photos, check availability and send inquiries. Owners manage the site through a protected dashboard.</p></div></div>
+      <div class="row"><h3>Alta Pinos<small>Residence website and owner tools</small><span class="row-links"><a class="more-link" href="projects/alta-pinos.html">View case study</a></span></h3><div><p>Visitors can explore residence photos, check availability and send inquiries. Owners manage the site through a protected dashboard.</p></div></div>
       <div class="row">
-        <h3>Hiraya Pines <small>Property Site Templates</small><span class="row-links"><a class="more-link" href="projects/hiraya-pines.html">Hiraya Pines Screens →</a></span></h3>
+        <h3>Hiraya Pines <small>Property Site Templates</small><span class="row-links"><a class="more-link" href="projects/hiraya-pines.html">View case study</a></span></h3>
         <div><p>Resort website with galleries, availability checks, inquiry forms and PIN-protected owner dashboards.</p></div>
-        <a class="more-link" href="https://hiraya-pines.vercel.app/" target="_blank" rel="noopener">Visit ↗</a>
+        <a class="more-link" href="https://hiraya-pines.vercel.app/" target="_blank" rel="noopener">Visit</a>
       </div>
       <div class="row" id="new-doors">
         <h3>New Doors PH<small>Property booking platform</small></h3>
         <div><p>Guests can browse villas, beach houses and event venues. I built the admin dashboard so the same team can manage listings, reservations and guest records.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span></div></div>
-        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=New%20Doors%20PH">Ask about this ↗</a>
+        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=New%20Doors%20PH">Ask about this</a>
       </div>
 
       <div class="row" id="dive">
         <h3>Let’s Dive Palawan<small>Dive operations demo</small></h3>
         <div><p>I built a demo for planning boat trips, assigning crew and reviewing guest waivers. It uses fictional records so a dive team can walk through a day’s schedule without sharing guest information.</p><div class="tags"><span class="tag">Expo</span><span class="tag">React Native Web</span><span class="tag">TypeScript</span></div></div>
-        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=Let%E2%80%99s%20Dive%20Palawan">Ask about this ↗</a>
+        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=Let%E2%80%99s%20Dive%20Palawan">Ask about this</a>
       </div>
 
       <div class="row" id="shifted">
         <h3>Shifted Wheels PH<small>Pre-owned vehicle listings</small></h3>
         <div><p>I paired a public car catalog with an owner dashboard. Buyers can browse vehicle photos and details, while the seller can prepare listings without editing the site code.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span></div></div>
-        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=Shifted%20Wheels%20PH">Ask about this ↗</a>
+        <a class="more-link" href="mailto:rjamscxx@gmail.com?subject=Shifted%20Wheels%20PH">Ask about this</a>
       </div>
 
 <div class="row">
-          <h3>Checkout Hub PH</h3><div><p><a class="more-link" href="projects/checkout-hub.html">Screenshots &amp; Case Study →</a></p>
+          <h3>Checkout Hub PH</h3><div><p><a class="more-link" href="projects/checkout-hub.html">View case study</a></p>
           <p class="kind">Offline Business Manager · The First App I Built</p>
           <p class="desc">I built it for my own frozen-goods business. It has eight modules in one offline-first file. Each invoice deducts stock, and the app warns about low stock and expiring items.</p>
           <div class="card-foot">
             <div class="tags"><span class="tag">PWA</span><span class="tag">Dexie</span><span class="tag">Offline-first</span></div>
-            <a class="more-link" href="https://checkout-hub-ph.vercel.app/" target="_blank" rel="noopener">Visit App ↗</a>
+            <a class="more-link" href="https://checkout-hub-ph.vercel.app/" target="_blank" rel="noopener">Visit App</a>
           </div>
         </div></div>
       <div class="row">
-        <h3>Dr. Corinne Auman &amp; Choice Care Navigators <small>WordPress &amp; Accessibility Overhaul</small><span class="row-links"><a class="more-link" href="projects/corinne-auman.html">Screenshots →</a></span></h3>
+        <h3>Dr. Corinne Auman &amp; Choice Care Navigators <small>WordPress &amp; Accessibility Overhaul</small><span class="row-links"><a class="more-link" href="projects/corinne-auman.html">View case study</a></span></h3>
         <div><p>Upgraded two live US WordPress websites (CorinneAuman.com and NavigateSeniorCare.com) within a 10-hour engagement: 13-page WCAG 2.1 AA accessibility pass, Cloudflare Turnstile anti-spam, required referral routing, and a two-step $350 paid consultation flow (QuickBooks + Calendly).</p><div class="tags"><span class="tag">WordPress</span><span class="tag">WCAG 2.1 AA</span><span class="tag">Cloudflare Turnstile</span></div></div>
-        <a class="more-link" href="https://corinneauman.com/" target="_blank" rel="noopener">Visit ↗</a>
+        <a class="more-link" href="https://corinneauman.com/" target="_blank" rel="noopener">Visit</a>
       </div>
 
       <div class="row">
-        <h3>Strukkd Labs Virtual Office <small>3D Operations Workspace</small><span class="row-links"><a class="more-link" href="projects/virtual-office.html">Screenshots →</a></span></h3>
+        <h3>Strukkd Labs Virtual Office <small>3D Operations Workspace</small><span class="row-links"><a class="more-link" href="projects/virtual-office.html">View case study</a></span></h3>
         <div><p>A 3D workspace for client intake, task allocation and artifact review, where AI-drafted work needs human approval before it moves forward.</p><div class="tags"><span class="tag">Three.js</span><span class="tag">Supabase</span><span class="tag">Zod</span></div></div>
-        <a class="more-link" href="https://strukkd-labs-virtual-office.vercel.app/" target="_blank" rel="noopener">Visit ↗</a>
+        <a class="more-link" href="https://strukkd-labs-virtual-office.vercel.app/" target="_blank" rel="noopener">Visit</a>
       </div>
 
       <div class="row">
-        <h3>Grayscale Coffee Club <small>Cafe POS &amp; Operations</small><span class="row-links"><a class="more-link" href="projects/grayscale-coffee-club.html">Screenshots →</a></span></h3>
+        <h3>Grayscale Coffee Club <small>Cafe POS &amp; Operations</small><span class="row-links"><a class="more-link" href="projects/grayscale-coffee-club.html">View case study</a></span></h3>
         <div><p>A cafe operations application with POS, kitchen workflows, menu management, inventory and reporting.</p></div>
         <span class="private">Private</span>
       </div>
 
       <div class="row">
-        <h3>Jazel Hub <small>Multi-Business Operations Hub</small><span class="row-links"><a class="more-link" href="projects/jazel-hub.html">Screenshots →</a></span></h3>
+        <h3>Jazel Hub <small>Multi-Business Operations Hub</small><span class="row-links"><a class="more-link" href="projects/jazel-hub.html">View case study</a></span></h3>
         <div><p>A multi-business hub for transport rentals, bookings, maintenance, food inventory and print jobs.</p></div>
         <span class="private">Private</span>
       </div>
 
       <div class="row">
-        <h3>Young Minds <small>Sales &amp; Expense Tracker</small><span class="row-links"><a class="more-link" href="projects/youngminds.html">Screenshots →</a></span></h3>
+        <h3>Young Minds <small>Sales &amp; Expense Tracker</small><span class="row-links"><a class="more-link" href="projects/youngminds.html">View case study</a></span></h3>
         <div><p>A sales and expense tracker with product, transaction and reporting screens.</p></div>
         <span class="private">Private</span>
       </div>
@@ -458,12 +488,12 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
-<section id="project-archive"><div class="wrap"><div class="eyebrow">Project Walkthroughs</div><h2>See the Screens Behind the Work.</h2><p>Explore the project archive for my role, features, workflows and screenshot galleries across websites, business applications and internal tools.</p><a class="btn btn-dark" href="work.html">Browse All Projects →</a></div></section>
+<section id="project-archive"><div class="wrap"><h2>Project walkthroughs</h2><p>Explore the project archive for my role, features, workflows and screenshot galleries across websites, business applications and internal tools.</p><a class="btn btn-dark" href="work.html">Browse all projects</a></div></section>
 <section id="experience">
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow">Experience</div><h2>Where I've Worked</h2></div>
-      <a class="more-link" href="resume.html">Full Resume →</a>
+      <a class="more-link" href="resume.html">Full Resume</a>
     </div>
     <div class="xp">
       <div class="when">November 2026 to present</div>

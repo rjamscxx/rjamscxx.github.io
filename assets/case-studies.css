@@ -19,3 +19,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:720px){.hide-sm{display:none}.nav{gap:16px}.intro{padding:36px 0 24px}}
 @media(max-width:420px){.nav{gap:10px;font-size:13px}.nav .btn{padding:8px 10px;font-size:13px}.brand{font-size:14px}}
 @media(max-width:350px){.top .wrap{flex-wrap:wrap;padding:10px 0;gap:6px}.nav{width:100%;justify-content:space-between}}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #367662;outline-offset:4px}
+.top{background:rgba(251,252,250,.97);border-color:#dfe5df}
+.top .brand{letter-spacing:-.025em;color:#142f28}
+.top .nav .btn-dark,.btn-dark,.filters button[aria-pressed=true]{background:#173e35;border-color:#173e35;color:white}
+.btn,.filters button{border-radius:8px;min-height:42px}
+.btn:hover,.filters button:hover{border-color:#285745}
+.btn-dark:hover,.top .nav .btn-dark:hover{background:#0c2c24;color:white}
+.eyebrow,.project .status{font:500 12px/1.55 "Geist Mono",monospace;letter-spacing:.035em;text-transform:none;color:#356554}
+.card,.project,.gallery figure,.cs-card{border-radius:16px;border:1px solid #dfe5df;box-shadow:0 4px 16px #173e3505}
+.card:hover,.project:hover,.gallery figure:hover{border-color:#9cb3a9}
+img{max-width:100%}
+@media(max-width:720px){.nav .hide-sm{display:none}.nav{gap:12px}.nav .btn{padding:8px 12px}.top .wrap{min-height:64px}}
+@media(max-width:400px){.top .nav{gap:9px}.top .nav .btn{padding:8px 9px}}
+
+:root{--paper:#fbfcfa;--ink:#14231e;--line:#dfe5df;--muted:#56645e}
+.cover,.gallery img{object-fit:contain;object-position:center;background:#f2f5f1}
+.gallery figure{display:flex;flex-direction:column}.gallery figcaption{font-weight:500;border-top:1px solid var(--line)}
+.gallery figcaption span{font-weight:400;line-height:1.55}
+.features li,.notice{background:#edf4ef;color:#214c3e}.project .btn{color:#214c3e}
+.project-body h2,.intro h1{overflow-wrap:anywhere}.lightbox-head{gap:12px}.lightbox-actions button{min-height:44px}
+@media(max-width:720px){.filters button{padding:9px 12px}.controls{gap:12px}.cover{height:auto}.gallery img{height:auto;max-height:60vh}}
+summary{cursor:pointer;color:#245748;font-weight:500;padding:16px 0}details{border-top:1px solid var(--line);margin-bottom:32px}
+.lightbox-head strong{overflow-wrap:anywhere}.lightbox-actions{flex-wrap:wrap}
