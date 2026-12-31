@@ -19,7 +19,7 @@
 <style>
 :root{
   --bg:#FBFBFA; --surface:#FFFFFF; --line:#EAEAEA; --line-strong:#D9D8D4;
-  --ink:#111111; --body:#2F3437; --muted:#787774;
+  --ink:#111111; --body:#2F3437; --muted:#605f5c;
   --green-bg:#EDF3EC; --green:#346538;
   --sans:'Geist','Helvetica Neue',Arial,sans-serif;
   --serif:'Newsreader',Georgia,serif;
@@ -73,12 +73,12 @@ section{padding:var(--s5) 0;border-top:1px solid var(--line)}
 .hero .links a{text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:3px}
 .hero .links a:hover{color:var(--ink)}
 .portrait{width:220px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:var(--s4);border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.stats div{padding:var(--s2) var(--s3)}
-.stats div+div{border-left:1px solid var(--line)}
-.stats dd{font-family:var(--serif);font-size:30px;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
-.stats dt{font-size:13.5px;color:var(--muted)}
-.stats div{display:flex;flex-direction:column-reverse}
+
+
+
+
+
+
 
 /* Cards */
 .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s ease-out}
@@ -103,7 +103,7 @@ section{padding:var(--s5) 0;border-top:1px solid var(--line)}
 .flow .eyebrow{margin-bottom:12px}
 .flow ol{list-style:none;display:grid;gap:8px}
 .flow li{display:flex;gap:10px;align-items:center;padding:9px 12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;font-size:14px;color:var(--ink)}
-.flow li span{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.flow li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);flex:none}
 
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2);margin-top:var(--s2)}
 .shot{aspect-ratio:16/10;border-bottom:1px solid var(--line);background:var(--bg);overflow:hidden}
@@ -171,9 +171,9 @@ footer a:hover{color:var(--ink)}
 [data-split] .w{display:inline-block}
 
 /* Stats (React Bits CountUp, rolling digits) */
-.roll{display:inline-block;height:1.2em;line-height:1.2em;overflow:hidden;vertical-align:top}
-.roll-strip{display:block;transition:transform 1.4s ease-out}
-.roll-strip span{display:block;height:1.2em}
+
+
+
 
 @media (max-width:860px){
   .feature,.contact{grid-template-columns:1fr}
@@ -189,9 +189,9 @@ footer a:hover{color:var(--ink)}
   .hero{padding-top:var(--s5)}
   .hero-grid{grid-template-columns:1fr;gap:var(--s3)}
   .portrait{width:96px;order:-1}
-  .stats{grid-template-columns:1fr 1fr}
-  .stats div:nth-child(3){border-left:0}
-  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+
+
+
   .grid2,.skills{grid-template-columns:1fr}
   .xp{grid-template-columns:1fr;gap:4px}
   .sec-head{flex-direction:column;gap:4px}
@@ -202,6 +202,10 @@ footer a:hover{color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
 .corporate{margin-top:var(--s3)}@media(min-width:900px){.corporate{display:grid;grid-template-columns:1fr 1fr}.corporate .shot{align-self:center}}
+.feature h3,.corporate h3{font:500 32px/1.15 var(--serif);margin-bottom:8px}
+.row .kind{font-size:13.5px;color:var(--muted);margin:6px 0}.row .card-foot{margin-top:10px}
+@media(max-width:420px){.nav{gap:10px;font-size:13px}.nav .btn{padding:8px 10px;font-size:13px}.brand{font-size:14px}.flow ol{grid-template-columns:1fr}}
+@media(max-width:350px){.top .wrap{flex-wrap:wrap;padding:10px 0;gap:6px;height:auto}.nav{width:100%;justify-content:space-between}}
 </style>
 </head>
 <body>
@@ -240,12 +244,7 @@ footer a:hover{color:var(--ink)}
       </div>
       <img class="portrait" src="assets/rj-photo.jpg" alt="Robert James Cabansay" width="220" height="220" />
     </div>
-    <dl class="stats" aria-label="Portfolio at a glance" data-countup>
-      <div><dt>Projects in the archive</dt><dd>21</dd></div>
-      <div><dt>Case studies</dt><dd>18</dd></div>
-      <div><dt>Screens in the galleries</dt><dd>232</dd></div>
-      <div><dt>New project summaries</dt><dd>3</dd></div>
-    </dl>
+
   </div>
 </section>
 
@@ -267,8 +266,8 @@ footer a:hover{color:var(--ink)}
 
     <article class="card feature">
       <div class="card-body">
-        <div class="eyebrow">01 · Project Supply Chain Management</div>
-        <h3>Singel IPMS</h3><p><a class="more-link" href="projects/singel-ipms.html">View the case study and 39 screens →</a></p>
+        <div class="eyebrow">Project Supply Chain Management</div>
+        <h3>Singel IPMS</h3><p><a class="more-link" href="projects/singel-ipms.html">Screenshots &amp; Case Study →</a></p>
         <p class="kind">Integrated Project Management System · Singel Group of Companies</p>
         <p class="desc">If a project requests 100 units and only 60 arrive, the team needs to know what is still due and where those 60 went. I built Singel IPMS to connect requests, purchase orders, warehouse receipts and deliveries to the same project.</p>
         <ul>
@@ -284,21 +283,21 @@ footer a:hover{color:var(--ink)}
       <div class="flow" aria-label="How a purchase moves through IPMS">
         <div class="eyebrow">From Request to Billing</div>
         <ol>
-          <li><span>01</span>Project needs</li>
-          <li><span>02</span>Request for quotation</li>
-          <li><span>03</span>Purchase order</li>
-          <li><span>04</span>Approval</li>
-          <li><span>05</span>Receiving</li>
-          <li><span>06</span>Picking and issuing</li>
-          <li><span>07</span>Delivery</li>
-          <li><span>08</span>Billing</li>
+          <li>Project needs</li>
+          <li>Request for quotation</li>
+          <li>Purchase order</li>
+          <li>Approval</li>
+          <li>Receiving</li>
+          <li>Picking and issuing</li>
+          <li>Delivery</li>
+          <li>Billing</li>
         </ol>
       </div>
     </article>
 <article class="card corporate">
         <div class="shot"><img src="assets/covers/singel-website.webp" alt="Singel Group homepage" loading="lazy" /></div>
         <div class="card-body">
-          <div class="eyebrow">02 · Corporate Web Development</div><h3>Singel Group Website</h3><p><a class="more-link" href="projects/singel-website.html">Screenshots &amp; Case Study →</a></p>
+          <div class="eyebrow">Corporate Web Development</div><h3>Singel Group Website</h3><p><a class="more-link" href="projects/singel-website.html">Screenshots &amp; Case Study →</a></p>
           <p class="kind">Corporate Site for Five Operating Companies</p>
           <p class="desc">The site has one page per division, a WebGL hero and scroll-driven motion that turns off for reduced-motion users. Seven browser checks measure motion, contrast, performance and layout overlap at six screen widths.</p>
           <div class="card-foot">
@@ -314,9 +313,9 @@ footer a:hover{color:var(--ink)}
 <section class="showcase" aria-label="Tenda Pro dashboard">
   <div class="wrap">
     <div class="showcase-head" data-cs-head>
-      <div class="eyebrow">03 · Tenda Pro · Restaurant Operations</div>
-      <h2>From the counter to the kitchen.</h2>
-      <p style="margin:16px 0">I built Tenda Pro so café staff can take an order and send it to the kitchen. Each sale deducts the ingredients in the recipe, so owners can check stock and food costs alongside sales.</p>
+      <div class="eyebrow">Restaurant Operations · SaaS</div>
+      <h2>Tenda Pro</h2>
+      <p style="margin:16px 0">Café staff take an order at the counter and send it straight to the kitchen. Each sale deducts the ingredients in the recipe, so owners can check stock and food costs alongside sales.</p>
       <p><a class="more-link" href="https://tendapro.app/" target="_blank" rel="noopener">Visit Tenda Pro ↗</a> &nbsp; <a class="more-link" href="projects/tenda-pro.html">Tenda Pro Screenshots &amp; Case Study →</a></p>
     </div>
     <div class="cs-stage" data-cs>
@@ -578,30 +577,6 @@ footer a:hover{color:var(--ink)}
     el.setAttribute('aria-label', el.textContent.trim())
     el.innerHTML = words.map(w => '<span class="w" aria-hidden="true">' + w + '</span>').join(' ')
     return el.querySelectorAll('.w')
-  }
-
-  // CountUp: each digit rolls to its value when the stats come into view
-  const stats = document.querySelector('[data-countup]')
-  if (stats) {
-    const strips = []
-    stats.querySelectorAll('dd').forEach(dd => {
-      const text = dd.textContent.trim()
-      dd.setAttribute('aria-label', text)
-      dd.innerHTML = [...text].map(ch => {
-        if (!/\d/.test(ch)) return '<span aria-hidden="true">' + ch + '</span>'
-        return '<span class="roll" aria-hidden="true"><span class="roll-strip" data-to="' + ch + '">' +
-          [0,1,2,3,4,5,6,7,8,9].map(n => '<span>' + n + '</span>').join('') + '</span></span>'
-      }).join('')
-      dd.querySelectorAll('.roll-strip').forEach(el => strips.push(el))
-    })
-    const run = () => strips.forEach((el, i) => {
-      el.style.transitionDelay = (reduce ? 0 : i * 70) + 'ms'
-      el.style.transform = 'translateY(' + (-1.2 * Number(el.dataset.to)) + 'em)'
-    })
-    if (reduce || !('IntersectionObserver' in window)) { strips.forEach(el => el.style.transition = 'none'); run() }
-    else new IntersectionObserver((entries, io) => {
-      if (entries.some(e => e.isIntersecting)) { run(); io.disconnect() }
-    }, { threshold: 0.4 }).observe(stats)
   }
 
   if (reduce || !window.gsap || !window.ScrollTrigger) return
