@@ -11,7 +11,7 @@
 <meta property="og:description" content="Explore 21 projects, including Singel IPMS for inventory and procurement, the Singel Group website and Tenda Pro for restaurant operations." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://rjamscxx.github.io/" />
-<meta property="og:image" content="https://rjamscxx.github.io/assets/portfolio-highlights.jpg" />
+<meta property="og:image" content="https://rjamscxx.github.io/assets/portfolio-home.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Robert James Cabansay | Full-Stack Developer Portfolio" />
 <meta name="twitter:description" content="Explore 21 projects, including Singel IPMS for inventory and procurement, the Singel Group website and Tenda Pro for restaurant operations." />
-<meta name="twitter:image" content="https://rjamscxx.github.io/assets/portfolio-highlights.jpg" />
+<meta name="twitter:image" content="https://rjamscxx.github.io/assets/portfolio-home.jpg" />
 <meta name="twitter:image:alt" content="Selected work by Robert James Cabansay featuring Singel IPMS, the Singel Group website and Tenda Pro." />
 
 
@@ -268,7 +268,36 @@ img{max-width:100%}
 .spotlights small{font-size:13px}
 }
 </style>
-</head>
+<style>
+.portfolio .hero{padding:0 0 28px}
+.portfolio .welcome{display:grid;grid-template-columns:1fr 24%;align-items:center;gap:3%;border-bottom:1px solid var(--line);padding-top:30px}
+.welcome>div{padding:20px 0 42px}
+.welcome img{display:block;width:100%;height:auto;align-self:end}
+.portfolio .welcome .eyebrow{font-size:17px}
+.portfolio .welcome h1{font:600 clamp(30px,5vw,54px)/1.12 var(--sans);letter-spacing:-.04em;margin:10px 0 14px}
+.portfolio .welcome p{font:400 clamp(17px,2vw,21px)/1.5 var(--sans);margin:0}
+.start-links,.featured-head{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:26px}
+.start-links a,.featured-head a,.other-work summary{font:600 16px/1.4 var(--sans);color:var(--ink);text-decoration:none;cursor:pointer;padding:12px 0}
+.start-links a:first-child{border-radius:32px;background:var(--ink);color:white;padding:13px 24px}
+.start-links a:first-child:hover{background:var(--accent)}
+.featured-head{justify-content:space-between;gap:6px}
+.portfolio .featured-head h2{font:600 28px/1.3 var(--sans);letter-spacing:-.025em;margin:0}
+.featured-head a,.other-work summary:hover{color:var(--accent)}
+.featured-head a:hover,.start-links a+a:hover{text-decoration:underline;text-underline-offset:5px}
+.other-work .listing{margin:12px 0 26px}
+.portfolio .spotlights{margin-bottom:6px}
+@media(max-width:700px){
+.portfolio .welcome{grid-template-columns:1fr 26%;padding:26px 0}
+.welcome>div{display:contents}
+.welcome img{grid-column:2;grid-row:1/3;align-self:center}
+.welcome p,.start-links{grid-column:1/-1}
+.portfolio .welcome{row-gap:10px}
+.portfolio .welcome h1,.portfolio .welcome .eyebrow{margin:0}
+.start-links{margin-top:8px;gap:16px}
+.portfolio .featured-head h2{font-size:21px}
+.featured-head a{font-size:14px}
+}
+</style></head>
 <body class="portfolio">
 
 <header class="top">
@@ -279,14 +308,22 @@ img{max-width:100%}
       <a class="hide-sm" href="#experience">Experience</a>
       <a class="hide-sm" href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn-dark" href="resume.html">Resume</a>
+      <a class="btn btn-dark" href="resume.html">Résumé</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-<section class="hero"><div class="wrap"><div class="identity"><img src="assets/rj-photo.jpg" alt="Robert James Cabansay" width="142" height="170"><div class="eyebrow">Portfolio</div><h1 id="identity">Robert James Cabansay</h1><div class="sub">Websites, Business Systems &amp; Internal Tools</div><p>I build websites, booking tools and business systems for small businesses, client teams and my own studio. These projects show my role, the workflows I built and the screens people use.</p><div class="meta">San Pedro, Laguna, Philippines <span>Virtual Assistant &amp; Full-Stack Developer</span><a href="mailto:rjamscxx@gmail.com">rjamscxx@gmail.com</a></div></div><div class="facts"><div><strong>21 projects</strong><small>Websites, systems and internal tools</small></div><div><strong>18 case studies</strong><small>Workflows and interface details</small></div><div><strong>3 overviews</strong><small>Booking, diving and automotive apps</small></div><div><strong>Demo data</strong><small>Sample records where noted</small></div></div><div class="rule" id="directory">Projects <a href="work.html">Search projects</a></div><nav class="spotlights" aria-label="Featured case studies"><a href="projects/singel-ipms.html"><span class="shot-frame"><img src="assets/gallery/ipms-dashboard.jpg" alt=""></span><span><strong>Singel IPMS</strong><small>Inventory &amp; procurement</small><small>In development</small></span></a><a href="projects/singel-website.html"><span class="shot-frame"><img src="assets/gallery/singel-top.jpg" alt=""></span><span><strong>Singel Group</strong><small>Corporate website</small><small>Paid / Completed</small></span></a><a href="projects/tenda-pro.html"><span class="shot-frame"><img src="assets/gallery/tenda-pos.webp" alt=""></span><span><strong>Tenda Pro</strong><small>Restaurant POS</small><small>Personal SaaS / Developed</small></span></a></nav><div class="listing"><a href="projects/gold-palace-streetwear.html"><div class="pair"><strong>Gold Palace Streetwear</strong><small>Paid / Live</small></div><small>Retail storefront &amp; operations</small></a><a href="projects/grimez.html"><div class="pair"><strong>Grimez Collection PH</strong><small>Paid / Live</small></div><small>Streetwear commerce</small></a><a href="projects/the-drop.html"><div class="pair"><strong>The Drop</strong><small>Paid / Live</small></div><small>Offline retail operations</small></a><a href="projects/leisure.html"><div class="pair"><strong>Leisure Travel and Tours</strong><small>Paid / Live</small></div><small>Travel bookings &amp; CMS</small></a><a href="projects/strukkd-os.html"><div class="pair"><strong>Strukkd Labs OS</strong><small>Personal brand</small></div><small>Studio operations</small></a><a href="projects/courtside.html"><div class="pair"><strong>Courtside PH</strong><small>Working SaaS</small></div><small>Sports reservations</small></a><a href="projects/alta-pinos.html"><div class="pair"><strong>Alta Pinos</strong><small>Website template</small></div><small>Residence website &amp; owner tools</small></a><a href="projects/hiraya-pines.html"><div class="pair"><strong>Hiraya Pines</strong><small>Website template</small></div><small>Resort website &amp; owner tools</small></a><a href="#new-doors"><div class="pair"><strong>New Doors PH</strong><small>Demo</small></div><small>Property bookings</small></a><a href="#dive"><div class="pair"><strong>Let’s Dive Palawan</strong><small>Mobile demo</small></div><small>Dive operations</small></a><a href="#shifted"><div class="pair"><strong>Shifted Wheels PH</strong><small>Brand website</small></div><small>Vehicle listings</small></a><a href="projects/checkout-hub.html"><div class="pair"><strong>Checkout Hub PH</strong><small>Archived project</small></div><small>Offline business management</small></a><a href="projects/corinne-auman.html"><div class="pair"><strong>Dr. Corinne Auman &amp; Choice Care Navigators</strong><small>Client work</small></div><small>WordPress &amp; accessibility</small></a><a href="projects/virtual-office.html"><div class="pair"><strong>Strukkd Labs Virtual Office</strong><small>Personal project</small></div><small>3D operations workspace</small></a><a href="projects/grayscale-coffee-club.html"><div class="pair"><strong>Grayscale Coffee Club</strong><small>Client project</small></div><small>Café POS &amp; operations</small></a><a href="projects/jazel-hub.html"><div class="pair"><strong>Jazel Hub</strong><small>Private client project</small></div><small>Multi-business operations</small></a><a href="projects/youngminds.html"><div class="pair"><strong>Young Minds</strong><small>Client project</small></div><small>Sales &amp; expense tracking</small></a><a href="projects/banots.html"><div class="pair"><strong>Banot’s Barbershop</strong><small>Paid / Live</small></div><small>Appointments &amp; queue management</small></a></div><div class="quick"><a href="resume.html">Online résumé</a><a href="assets/Robert-James-Cabansay-Resume.pdf" download>Download résumé PDF</a></div></div></section>
+<section class="hero"><div class="wrap"><div class="welcome">
+<div><div class="eyebrow">Full-Stack Developer</div>
+<h1 id="identity">Robert James Cabansay</h1>
+<p>I build websites, booking tools and business systems.</p>
+<div class="start-links"><a href="#directory">View work</a><a href="#contact">Get in touch</a></div></div>
+<img src="assets/rj-photo.jpg" width="260" height="260" alt="Robert James Cabansay">
+</div>
+<div id="directory" class="featured-head"><h2>Featured work</h2><a href="work.html">All 21 projects</a></div>
+<nav class="spotlights" aria-label="Featured case studies"><a href="projects/singel-ipms.html"><span class="shot-frame"><img src="assets/gallery/ipms-dashboard.jpg" alt=""></span><span><strong>Singel IPMS</strong><small>Inventory &amp; procurement</small><small>In development</small></span></a><a href="projects/singel-website.html"><span class="shot-frame"><img src="assets/gallery/singel-top.jpg" alt=""></span><span><strong>Singel Group</strong><small>Corporate website</small><small>Paid / Completed</small></span></a><a href="projects/tenda-pro.html"><span class="shot-frame"><img src="assets/gallery/tenda-pos.webp" alt=""></span><span><strong>Tenda Pro</strong><small>Restaurant POS</small><small>Personal SaaS / Developed</small></span></a></nav><details class="other-work"><summary>Explore 18 more projects</summary><div class="listing"><a href="projects/gold-palace-streetwear.html"><div class="pair"><strong>Gold Palace Streetwear</strong><small>Paid / Live</small></div><small>Retail storefront &amp; operations</small></a><a href="projects/grimez.html"><div class="pair"><strong>Grimez Collection PH</strong><small>Paid / Live</small></div><small>Streetwear commerce</small></a><a href="projects/the-drop.html"><div class="pair"><strong>The Drop</strong><small>Paid / Live</small></div><small>Offline retail operations</small></a><a href="projects/leisure.html"><div class="pair"><strong>Leisure Travel and Tours</strong><small>Paid / Live</small></div><small>Travel bookings &amp; CMS</small></a><a href="projects/strukkd-os.html"><div class="pair"><strong>Strukkd Labs OS</strong><small>Personal brand</small></div><small>Studio operations</small></a><a href="projects/courtside.html"><div class="pair"><strong>Courtside PH</strong><small>Working SaaS</small></div><small>Sports reservations</small></a><a href="projects/alta-pinos.html"><div class="pair"><strong>Alta Pinos</strong><small>Website template</small></div><small>Residence website &amp; owner tools</small></a><a href="projects/hiraya-pines.html"><div class="pair"><strong>Hiraya Pines</strong><small>Website template</small></div><small>Resort website &amp; owner tools</small></a><a href="#new-doors"><div class="pair"><strong>New Doors PH</strong><small>Demo</small></div><small>Property bookings</small></a><a href="#dive"><div class="pair"><strong>Let’s Dive Palawan</strong><small>Mobile demo</small></div><small>Dive operations</small></a><a href="#shifted"><div class="pair"><strong>Shifted Wheels PH</strong><small>Brand website</small></div><small>Vehicle listings</small></a><a href="projects/checkout-hub.html"><div class="pair"><strong>Checkout Hub PH</strong><small>Archived project</small></div><small>Offline business management</small></a><a href="projects/corinne-auman.html"><div class="pair"><strong>Dr. Corinne Auman &amp; Choice Care Navigators</strong><small>Client work</small></div><small>WordPress &amp; accessibility</small></a><a href="projects/virtual-office.html"><div class="pair"><strong>Strukkd Labs Virtual Office</strong><small>Personal project</small></div><small>3D operations workspace</small></a><a href="projects/grayscale-coffee-club.html"><div class="pair"><strong>Grayscale Coffee Club</strong><small>Client project</small></div><small>Café POS &amp; operations</small></a><a href="projects/jazel-hub.html"><div class="pair"><strong>Jazel Hub</strong><small>Private client project</small></div><small>Multi-business operations</small></a><a href="projects/youngminds.html"><div class="pair"><strong>Young Minds</strong><small>Client project</small></div><small>Sales &amp; expense tracking</small></a><a href="projects/banots.html"><div class="pair"><strong>Banot’s Barbershop</strong><small>Paid / Live</small></div><small>Appointments &amp; queue management</small></a></div></details><div class="quick"><a href="resume.html">Online résumé</a><a href="assets/Robert-James-Cabansay-Resume.pdf" download>Download résumé PDF</a></div></div></section>
 
 <section id="about" class="statement" aria-label="About">
   <div class="wrap">
