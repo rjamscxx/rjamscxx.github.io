@@ -13,9 +13,9 @@
 <meta property="og:url" content="https://rjamscxx.github.io/" />
 <meta property="og:image" content="https://rjamscxx.github.io/assets/gallery/ipms-dashboard.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet" />
+
+
+
 <style>
 :root{
   --bg:#FBFBFA; --surface:#FFFFFF; --line:#EAEAEA; --line-strong:#D9D8D4;
@@ -237,8 +237,9 @@ img{max-width:100%}
 @media(max-width:420px){.flow ol{grid-template-columns:1fr}}
 .cs-card img{display:block}
 </style>
+<link rel="stylesheet" href="assets/editorial.css">
 </head>
-<body>
+<body class="portfolio">
 
 <header class="top">
   <div class="wrap">
@@ -255,33 +256,48 @@ img{max-width:100%}
 
 <main id="top">
 
-<section class="hero">
+<section class="hero" aria-labelledby="identity">
   <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="status"><i></i>Open to full-time, contract and freelance work</span>
-        <h1 data-split>Software for everyday business operations.</h1>
-        <p class="lede">I’m Robert James Cabansay, a full-stack developer in San Pedro, Laguna. I lead development of Singel IPMS, which tracks project materials from purchase request to delivery. I also built Tenda Pro for cafés and restaurants.</p>
-        <div class="actions">
-          <a class="btn btn-dark" href="mailto:rjamscxx@gmail.com">Email me</a>
-          <a class="btn" href="assets/Robert-James-Cabansay-Resume.pdf" download>Download résumé</a>
-        </div>
-        <div class="links">
-          <a href="https://github.com/rjamscxx" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/robert-james-cabansay-197a80160" target="_blank" rel="noopener">LinkedIn</a>
-          <span>San Pedro, Laguna</span>
-        </div>
-      </div>
-      <img class="portrait" src="assets/rj-photo.jpg" alt="Robert James Cabansay" width="220" height="220" />
+    <div class="profile">
+      <div><p class="kicker">Selected work</p>
+      <h1 id="identity">Robert James Cabansay</h1>
+      <p class="byline">Full-stack developer <span>·</span> San Pedro, Laguna, Philippines</p></div>
+      <img src="assets/rj-photo.jpg" width="116" height="116" alt="Robert James Cabansay">
     </div>
-
+    <p class="intro-copy">I build software for the work behind a business, from approving purchase requests and receiving stock to taking restaurant orders and managing reservations.</p>
+    <div class="quick"><a href="mailto:rjamscxx@gmail.com">rjamscxx@gmail.com</a><a href="assets/Robert-James-Cabansay-Resume.pdf" download>Download résumé</a></div>
+  </div>
+</section>
+<section class="directory" aria-labelledby="directory">
+  <div class="wrap"><div class="dir-head"><h2 id="directory">Project directory</h2><a href="work.html">Search projects</a></div>
+    <ul><li><a href="projects/singel-ipms.html"><strong>Singel IPMS</strong><span>Project Supply Chain</span></a></li>
+<li><a href="projects/singel-website.html"><strong>Singel Group of Companies Website</strong><span>Paid client website · Completed</span></a></li>
+<li><a href="projects/tenda-pro.html"><strong>Tenda Pro</strong><span>Personal SaaS · Developed</span></a></li>
+<li><a href="projects/gold-palace-streetwear.html"><strong>Gold Palace Streetwear</strong><span>Retail Storefront &amp; Operations</span></a></li>
+<li><a href="projects/grimez.html"><strong>Grimez Collection PH</strong><span>Streetwear Commerce</span></a></li>
+<li><a href="projects/the-drop.html"><strong>The Drop</strong><span>Offline Retail Operations</span></a></li>
+<li><a href="projects/leisure.html"><strong>Leisure Travel and Tours</strong><span>Travel Bookings &amp; CMS</span></a></li>
+<li><a href="projects/strukkd-os.html"><strong>Strukkd Labs OS</strong><span>Personal brand · Studio operations</span></a></li>
+<li><a href="projects/courtside.html"><strong>Courtside PH</strong><span>Working SaaS · Sports reservations</span></a></li>
+<li><a href="projects/alta-pinos.html"><strong>Alta Pinos</strong><span>Residence Website &amp; Owner Tools</span></a></li>
+<li><a href="projects/hiraya-pines.html"><strong>Hiraya Pines</strong><span>Resort Website &amp; Owner Tools</span></a></li>
+<li><a href="#new-doors"><strong>New Doors PH</strong><span>Property booking platform</span></a></li>
+<li><a href="#dive"><strong>Let’s Dive Palawan</strong><span>Dive operations demo</span></a></li>
+<li><a href="#shifted"><strong>Shifted Wheels PH</strong><span>Pre-owned vehicle listings</span></a></li>
+<li><a href="projects/checkout-hub.html"><strong>Checkout Hub PH</strong><span>Offline Business Manager</span></a></li>
+<li><a href="projects/corinne-auman.html"><strong>Dr. Corinne Auman &amp; Choice Care Navigators</strong><span>WordPress &amp; Accessibility</span></a></li>
+<li><a href="projects/virtual-office.html"><strong>Strukkd Labs Virtual Office</strong><span>Personal project · 3D workspace</span></a></li>
+<li><a href="projects/grayscale-coffee-club.html"><strong>Grayscale Coffee Club</strong><span>Cafe POS &amp; Operations</span></a></li>
+<li><a href="projects/jazel-hub.html"><strong>Jazel Hub</strong><span>Multi-Business Operations</span></a></li>
+<li><a href="projects/youngminds.html"><strong>Young Minds</strong><span>Sales &amp; Expense Tracking</span></a></li>
+<li><a href="projects/banots.html"><strong>Banot’s Barbershop</strong><span>Paid client work · Live</span></a></li></ul>
   </div>
 </section>
 
 <section id="about" class="statement" aria-label="About">
   <div class="wrap">
     <div class="eyebrow">About</div>
-    <p class="reveal" data-reveal>I started coding to run my own small business, because a notebook couldn't keep up with the orders. Today I build inventory, procurement, point of sale and booking systems for other owners, and every client gets their own code, hosting and database.</p>
+    <p class="reveal" data-reveal>I started coding when a notebook couldn’t keep up with orders for my small business. Today I lead development of Singel IPMS and build Tenda Pro for cafés and restaurants. My clients receive their own code, hosting and database accounts.</p>
   </div>
 </section>
 
@@ -600,44 +616,7 @@ img{max-width:100%}
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-/* Motion adapted from React Bits (SplitText, ScrollReveal, CountUp) and the
-   21st.dev Container Scroll Animation, rewritten for this static page. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
-  const splitWords = el => {
-    const words = el.textContent.trim().split(/\s+/)
-    el.setAttribute('aria-label', el.textContent.trim())
-    el.innerHTML = words.map(w => '<span class="w" aria-hidden="true">' + w + '</span>').join(' ')
-    return el.querySelectorAll('.w')
-  }
-
-  if (reduce || !window.gsap || !window.ScrollTrigger) return
-  gsap.registerPlugin(ScrollTrigger)
-
-  // SplitText: headline words rise in on load
-  const h1 = document.querySelector('[data-split]')
-  if (h1) gsap.from(splitWords(h1), { opacity: 0, y: 24, duration: 0.8, ease: 'power3.out', stagger: 0.06, delay: 0.1 })
-
-  // ScrollReveal: words go from faint to solid as the paragraph scrolls through
-  const rev = document.querySelector('[data-reveal]')
-  if (rev) {
-    const words = splitWords(rev)
-    gsap.fromTo(words, { opacity: 0.15 }, { opacity: 1, ease: 'none', stagger: 0.05, scrollTrigger: { trigger: rev, start: 'top 85%', end: 'bottom 45%', scrub: true } })
-  }
-
-  // Container Scroll Animation: the screenshot tilts flat and settles as it scrolls in
-  const stage = document.querySelector('[data-cs]')
-  if (stage) {
-    const small = matchMedia('(max-width: 720px)').matches
-    const st = { trigger: stage, start: 'top bottom', end: 'top 20%', scrub: true }
-    gsap.fromTo('[data-cs-card]', { rotateX: 20, scale: small ? 0.94 : 1.05 }, { rotateX: 0, scale: 1, ease: 'none', scrollTrigger: st })
-    gsap.fromTo('[data-cs-head]', { y: 0 }, { y: -24, ease: 'none', scrollTrigger: { ...st } })
-  }
-})()
-
 const form = document.getElementById('contactForm')
 const msg = document.getElementById('formMsg')
 form.addEventListener('submit', async e => {

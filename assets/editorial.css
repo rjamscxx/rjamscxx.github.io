@@ -1,0 +1,80 @@
+@font-face{font-family:PortfolioSans;src:url("fonts/Inter_400Regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:PortfolioSans;src:url("fonts/Inter_700Bold.woff") format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Lora;src:url("fonts/Lora_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+html:root{--bg:#fff;--paper:#fff;--ink:#152923;--body:#30423b;--muted:#50615a;--accent:#245748;--green:#245748;--line:#d4dfd9;--sans:PortfolioSans,Arial,sans-serif;--serif:Lora,Georgia,serif;--mono:var(--sans);--max:964px;scroll-padding-top:78px}
+html body{margin:0;background:white;color:var(--body);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body a:focus-visible{outline:3px solid #367662;outline-offset:3px}
+body .top{position:sticky;top:0;z-index:12;background:white;border-bottom:1px solid var(--line);padding:0}
+body .top .wrap,body footer .wrap,body main.wrap,.portfolio main .wrap{box-sizing:border-box;width:min(916px,calc(100% - 48px));padding-inline:0;margin:auto}
+body .top .wrap,body footer .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;height:auto;gap:14px}
+body .top .nav,.quick{display:flex;align-items:center;gap:22px;font-size:14px}
+body .top a,body .top .nav .btn,body .top .nav .btn:hover,.quick a,.dir-head a,body footer a{min-height:0;background:none;border:0;border-radius:0;padding:6px 0;text-decoration:none;font:700 14px/1.5 var(--sans);color:var(--green)}
+body .top .nav a:not(.btn){font-weight:400;color:var(--body)}
+body .top a:hover,.quick a:hover,.dir-head a:hover,body footer a:hover{text-decoration:underline;text-underline-offset:4px}
+body .top .brand{letter-spacing:0;color:var(--ink)}
+body main .eyebrow,body main .kicker,body main .project .status,.cv .page h3{font:700 13px/1.45 var(--sans);letter-spacing:.025em;text-transform:uppercase;color:var(--green);margin:0 0 9px}
+body main h1,body main .profile h1,body main .page .name,body.cv main .page h2.title{font:400 clamp(32px,5vw,50px)/1.17 var(--serif);letter-spacing:-.03em;color:var(--ink);margin:0 0 12px}
+body main h2,.portfolio .sec-head h2,.portfolio .showcase-head h2,.portfolio #project-archive h2,.portfolio .contact h2{font:400 clamp(26px,3.2vw,33px)/1.24 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.portfolio .hero{padding:48px 0 26px}
+.profile,.dir-head{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.profile img,.cv .page .photo{border:0;border-radius:0;object-fit:cover;flex:none}
+.profile .byline{color:var(--muted);font-size:15px}.byline span{margin-inline:6px}
+.intro-copy{font-size:17px;margin-top:22px;max-width:78ch}
+.quick{margin-top:12px;flex-wrap:wrap;gap:4px 22px}
+.portfolio main section:not(.hero){border:0;padding:0}
+.portfolio main section:not(.hero)>.wrap{border-top:1px solid var(--line);padding-block:34px 42px}
+.directory .dir-head{align-items:baseline;flex-wrap:wrap;gap:6px}
+.directory ul{margin:18px 0 0;padding:0;list-style:none;columns:2;column-gap:6%}
+.directory li{break-inside:avoid;page-break-inside:avoid}
+.directory li a{display:block;padding:11px 0;text-decoration:none;color:var(--ink);line-height:1.4}
+.directory li a:hover strong{text-decoration:underline;text-underline-offset:4px;color:var(--green)}
+.directory strong{font-size:16px}.directory li span{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.portfolio .statement .reveal{font:400 17px/1.65 var(--sans);letter-spacing:0;color:var(--body);max-width:79ch}
+body main .project,body main .gallery figure,body main .card,body main .cs-card{border:0;border-radius:0;box-shadow:none;background:white}
+body main .gallery img,body main .cover,.portfolio .shot,.portfolio .cs-card img{box-sizing:border-box;border:1px solid var(--line);background:#f6f8f7}
+body main .project-body,.portfolio .card .card-body,.portfolio .feature .card-body,.portfolio .card.contact{padding:20px 0}
+.portfolio .feature,.portfolio .corporate,.portfolio .grid2,.portfolio .skills{gap:32px}
+.portfolio .flow{padding:0;border:0;background:white}
+.portfolio .feature-shot img,.portfolio .flow li,body main .notice{border-radius:0}
+.portfolio .card.skill{border-top:1px solid var(--line);padding:16px 0}
+body main .project h2{font:700 20px/1.35 var(--sans);letter-spacing:0}
+body main .project .btn,body main .more-link{border:0;background:none;padding:0;color:var(--green);font:700 14px/1.6 var(--sans);text-decoration:underline;text-decoration-color:#b8cdc4;text-underline-offset:4px;min-height:0}
+body main .project .btn:hover,body main .more-link:hover{text-decoration-color:currentColor}
+body main .gallery figcaption{padding:12px 0;border:none}
+body main .gallery,body main .projects{gap:32px}
+body main .meta h2{font:700 13px/1.45 var(--sans);color:var(--green);letter-spacing:.025em}
+body footer{border-top:1px solid var(--line);padding:12px 0}
+body footer .wrap{flex-wrap:wrap}
+@media screen{
+.cv main{max-width:846px;width:calc(100% - 48px);margin:auto}
+.cv main .page{max-width:none;box-shadow:none;border:none;border-radius:0;background:white;margin:0;padding:44px 0;position:relative}
+.cv .page .photo{right:0;top:42px}
+.cv .page .small{color:var(--muted);font-size:14px}
+.cv .page .photo~.small:first-of-type,.cv .page .name+.small{padding-right:122px}
+.cv .page .name+.small+.body{clear:both;margin-top:24px}
+.cv .page h3{border-top:1px solid var(--line);padding-top:18px;margin-top:26px}
+.cv .page .project-line b{color:var(--green)}
+.cv .page+.page{border-top:1px solid var(--line)}
+}
+@media(max-width:720px){
+body .top .wrap,body footer .wrap,body main.wrap,.portfolio main .wrap,.cv main{width:calc(100% - 36px)}
+body .top .nav{gap:14px}.top .nav .hide-sm{display:none}
+body .top .nav a,body .top .nav .btn{font-size:13px}
+.directory ul{columns:1;margin-top:10px}.directory li a{padding:10px 0}
+.profile{align-items:flex-start;gap:10px}.profile img{width:76px;height:76px}
+.profile .byline{font-size:14px}.byline span{display:none}.byline span::after{content:" "}.profile .byline{white-space:normal}
+.portfolio .hero{padding-block:28px 22px}.intro-copy{font-size:16px;margin-top:14px}
+.portfolio main section:not(.hero)>.wrap{padding-block:26px}
+.portfolio .skills,.portfolio .grid2,body main .gallery,body main .projects{gap:20px}
+.cv .page .name+.small{padding-right:0}.cv main .page{padding-block:26px}.cv .page .photo{float:right;width:70px;height:70px;position:static;margin:0 0 8px 10px}.cv .page .photo~.name{padding:0}
+}
+@media(max-width:450px){.cv .top .wrap,.top .wrap{flex-wrap:wrap;gap:6px}body .top .nav{gap:10px}body.cv .top .nav a,body.cv .top .nav .btn{font-size:12px}.profile .byline span{display:inline;margin:0 2px}}
+@media(max-width:360px){body .top .wrap{padding-block:8px;flex-wrap:wrap}.top .nav{width:100%;justify-content:space-between}}
+@media print{.cv .top,.cv footer{display:none}.cv .page .kicker{font-size:10px;margin:0}.cv main .page h1.name,.cv main .page h2.title{font-size:24px;margin:0}.cv .page h3{font-size:11px;margin:12px 0 5px}.cv .page p{font-size:11px;line-height:1.32}.cv .page .project-line{font-size:10px}}
+
+body .top .nav a.btn.btn-dark,body .top .nav a.btn.btn-dark:hover{background:transparent;color:var(--green);border:none}
+body .top .wrap{box-sizing:border-box}
+body main .profile .byline span{display:inline}
+body main .card h3,body main .row h3{color:var(--ink)}
+.cv .page .kicker{max-width:calc(100% - 116px)}
+@media(max-width:720px){.cv .page .kicker{max-width:none}.profile .byline span{margin:0}}
